@@ -1,0 +1,48 @@
+.ipl-dashboard-container {
+  min-height: 100vh;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-size: cover;
+}
+
+@media (min-width: 992px) {
+  .ipl-dashboard-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  }
+}
+
+.dashboard-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.dashboard-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}
+
+.ipl-logo-img {
+  width: 30px;
+}
+
+.list-item-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.list-item {
+  list-style-type: none;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+}
+.link-item {
+  text-decoration: none;
+  display: block;
+}

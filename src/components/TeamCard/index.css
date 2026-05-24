@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.team-items-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  padding: 20px;
+}
+.team-img {
+  width: 30px;
+}
+
+.team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}
